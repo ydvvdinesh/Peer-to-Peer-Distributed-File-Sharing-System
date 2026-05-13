@@ -1,0 +1,17 @@
+3. Network (Internet) Layer
+Protocol	Purpose (What it does)	When to Use (Understanding)
+IP	Provides addressing and routing	Every internet communication
+ICMP	Reports errors and network status	Ping command, troubleshooting
+ARP	Finds MAC address from IP	Local network communication
+RARP	Finds IP from MAC	Older systems (rarely used now)
+🔸 4. Network Access Layer
+Protocol/Tech	Purpose (What it does)	When to Use (Understanding)
+Ethernet	Wired communication	LAN connections (cable)
+Wi-Fi	Wireless communication	Mobile/laptop internet
+PPP	Direct connection between two devices	Dial-up or point-to-point links
+Frame Relay	Fast packet-switched WAN	Older WAN networks
+🔸 5. Routing Protocols
+Protocol	Purpose (What it does)	When to Use (Understanding)
+RIP	Finds route using distance (hop count)	Small networks
+OSPF	Finds shortest path using topology	Large networks
+BGP	Routes data between different networks (Internet)	Internet-level routing
